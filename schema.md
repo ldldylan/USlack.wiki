@@ -17,38 +17,48 @@
 + index on `session_token, unique: true`
 + `has_many workspaces`
 + `has_many messages`
++ `has_many admined_channels`
   
 ## `Subscriptions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `body`               | string    | not null                       |
+| `subscribeable_id`   | bigint    | not null, foreign key          |
+| `subscribeable_type` | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
++ `Subscribeable_type: Workspaces, Channels, Group Chats, Threads, Direct Messages`
 + `author_id` references `users`
 + index on `author_id`
 + `belongs_to author`
++ `belongs_to subscribeable`
   
 ## `Workspaces`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |
-| `chirp_id`        | integer   | not null, indexed, foreign key |             
+| `name`            | string    | not null                       |
+| `user_id`         | bigint    | not null, indexed, foreign key |            
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
 + `belongs_to owner`
 + `belongs_to user`
++ `has_many subscriptions`
++ `has_many members through suscriptions`
++ `has_many channels`
++ `has_many direct chats`
++ `has_many group chats`
++ `has_many threads`
 
 ## `Channels`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |
+| `admin_id`        | bigint    | not null, indexed, foreign key |
 | `workspace_id`    | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -61,12 +71,16 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
+| `name`            | string    | not null, indexed              |
+| `description`     | string    | not null                       |
 | `workspace_id`    | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id` references `users`  
 + `belongs_to workspace`
-+ `belongs_to user`
++ `belongs_to admin`
++ `has_many subscriptions`
++ `has_many members through subhscriptions`
++ `has_many messages`
 
 To be fixed later
