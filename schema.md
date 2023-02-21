@@ -67,7 +67,7 @@
 + `belongs_to workspace`
 + `belongs_to user`
 
-## `direct_chat`
+## `direct_messages`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
