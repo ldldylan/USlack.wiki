@@ -46,7 +46,6 @@
                 messagable_id: 5,
                 messagable_type: "Channel"
             }
-
         },
         workspaces: {
              1: {
