@@ -24,6 +24,7 @@
                 display_name: "Emily"
             }
         },
+
         messages: {
             2: {
                 id: 2,
@@ -32,6 +33,7 @@
                 messagable_id: 5,
                 messagable_type: "Channel"
             },
+
             3: {
                 id: 3,
                 text: "What's up",
@@ -39,6 +41,7 @@
                 messagable_id: 5,
                 messagable_type: "Channel"
             }, 
+
             7: {
                 id: 7,
                 text: "How are you doing?",
@@ -47,6 +50,7 @@
                 messagable_type: "Channel"
             }
         },
+
         workspaces: {
              1: {
                 id: 1,
@@ -54,6 +58,7 @@
                 adminId: 2,
                 // members: [1,2,3]
             },
+
             2: {
                 id: 2,
                 name: 'workspace2',
@@ -61,6 +66,7 @@
                 // members: [1,2]
             }
         },
+
         channels: {
             5: {
                 id: 5,
@@ -75,6 +81,7 @@
                 name: "Trivia"
             }
         },
+
         groups: {
             3: {
                 id: 3
@@ -86,21 +93,15 @@
                 id: 12
             }
         }, 
-    },
-    ui: {
-        modals: {
-             editModalDisplayed: false,
-             channelDetailsModalDisplayed: false,
-             createChannelModalDisplayed: false,
-             groupDetailsModalDisplayed: false,
-             editChannelModalDisplayed: false,
-             loading: true/false
-        }
-    },
+    
+
+    ui: {loading: true/false}
+
     errors: {
         login: ["Incorrect username/password"],
         message: ["Message cannot be blank"],
         search: ["No users or channels found"]
     }, 
-    session: { currentUserId: 5}
-}
+
+    session: { currentUserId: 6}
+}, }
