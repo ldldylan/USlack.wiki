@@ -19,7 +19,7 @@
 + `has_many messages`
 + `has_many admined_channels`
   
-## `Subscriptions`
+## `subscriptions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
@@ -48,7 +48,7 @@
 + `belongs_to owner`
 + `belongs_to user`
 + `has_many subscriptions`
-+ `has_many members through subscriptions
++ `has_many members through subscriptions`
 + `has_many channels`
 + `has_many direct chats`
 + `has_many group chats`
