@@ -29,13 +29,13 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `Subscribeable_type: Workspaces, Channels, Group Chats, Threads, Direct Messages`
++ `Subscribeable_type: Workspaces, Channels, Group Chats, Threads, Direct Messages
 + `author_id` references `users`
 + index on `author_id`
 + `belongs_to author`
-+ `belongs_to subscribeable`
++ `belongs_to subscribable
   
-## `Workspaces`
+## `workspaces`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -48,13 +48,13 @@
 + `belongs_to owner`
 + `belongs_to user`
 + `has_many subscriptions`
-+ `has_many members through suscriptions`
++ `has_many members through subscriptions
 + `has_many channels`
 + `has_many direct chats`
 + `has_many group chats`
 + `has_many threads`
 
-## `Channels`
+## `channels`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -67,7 +67,7 @@
 + `belongs_to workspace`
 + `belongs_to user`
 
-## `Direct Chat`
+## `direct_chat`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
