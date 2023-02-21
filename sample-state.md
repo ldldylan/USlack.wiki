@@ -104,4 +104,3 @@
     }, 
 
     session: { currentUserId: 6}
-}, }
