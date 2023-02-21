@@ -27,7 +27,7 @@
 + `PATCH /api/workspaces/:workspace_id/channels/:channel_id` - edit a channel
 + `DELETE /api/workspaces/:workspace_id/channels/:channel_id` - delete a specific channel
 
-messages
+### `messages`
 + `GET /api/workspaces/:workspace_id/channels/:channel_id/messages` - returns all messages for the specific channel
 + `POST /api/workspaces/:workspace_id/channels/:channel_id/messages` - creates a message in a specific channel
 + `PATCH /api/workspaces/:workspace_id/channels/:channel_id/messages/:message_id` - edit a message
