@@ -80,7 +80,7 @@
 + `belongs_to workspace`
 + `belongs_to admin`
 + `has_many subscriptions`
-+ `has_many members through subhscriptions`
++ `has_many members through subscriptions`
 + `has_many messages`
 
 To be fixed later
