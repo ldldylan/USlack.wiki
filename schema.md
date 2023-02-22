@@ -29,7 +29,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `Subscribeable_type: Workspaces, Channels, Group Chats, Threads, Direct Messages
++ `Subscribeable_type`: Workspaces, Channels, Group Chats, Threads, Direct Messages
 + `author_id` references `users`
 + index on `author_id`
 + `belongs_to author`
