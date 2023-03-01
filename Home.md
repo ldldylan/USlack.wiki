@@ -2,7 +2,7 @@ Welcome to the USlack wiki!
 
 # USlack Design Documents
 
-[USlack Live]()
+[USlack Live](https://uslack.onrender.com/)
 
 + [Feature List](feature-list)
 + [Schema](schema)
